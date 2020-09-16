@@ -82,6 +82,10 @@ okta:
     client-id: bWMv7iivAHsJGPfKlEo84nJwK1SW5sjtp3J8P6u2
     client-secret: 2m6YJtldssGpk2zOAa2fJZMpzURIpSzflFkJjGkY
 ```
+
+For more examples check out the [Okta Samples GitHub Org](https://github.com/search?q=org%3Aokta-samples+org%3Aokta-samples+filename%3A.okta%2Fokta.yaml).
+
+
 ## Official Samples
 
 Sample projects in the GitHub org: [otka-samples](https://github.com/okta-samples) are listed when a user runs `okta start` from an "empty" directory (where "empty" is a directory that does NOT contain a `.okta/okta.yaml` file)
