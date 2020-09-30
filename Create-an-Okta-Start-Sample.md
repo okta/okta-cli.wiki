@@ -26,6 +26,10 @@ oauthClient:
   # Possible values: web, browser, native, service
   applicationType: web
 
+# (Optional) List of trusted domains (both CORS and Redirect are enabled)
+trustedOrigins:
+  - http://localhost:8080/
+
 # directions to be printed to the user after running `okta start`, 
 # if you need to run an `install` command first make sure you include i.e. `npm install && npm start`
 directions: |+2
