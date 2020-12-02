@@ -52,6 +52,7 @@ Running `okta start` on a project will read ALL files and replace the following 
 * `CLI_OKTA_ISSUER_ID` - The Id of the Authorization Server, i.e. `default` (**NOTE:** use `CLI_OKTA_ISSUER` when possible)
 * `CLI_OKTA_CLIENT_ID` - The created OIDC application's ID
 * `CLI_OKTA_CLIENT_SECRET` - The created OIDC application's client secret
+* `CLI_OKTA_REVERSE_DOMAIN` - The reversed domain name, commonly used for mobile application redirect schemes, e.g. the Okta URL of `https://dev-123456.okta.com` would result in `com.okta.dev-123456`
 
 These should be used with `${...}` notation. For example, an `okta.env` file might look like this:
 
